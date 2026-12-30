@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Vector database
+Data/vectorstore/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
